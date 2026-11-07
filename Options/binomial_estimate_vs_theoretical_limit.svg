@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500">
+  <defs>
+    <style>
+      .bg { fill: #000000; }
+      .axis { stroke: #c9ced6; stroke-width: 2; }
+      .grid { stroke: #5c6773; stroke-width: 1; stroke-dasharray: 5 6; opacity: 0.9; }
+      .tick { stroke: #c9ced6; stroke-width: 2; }
+      .label { fill: #e5e7eb; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 18px; }
+      .small { fill: #d1d5db; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 16px; }
+      .title { fill: #e5e7eb; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 17px; }
+      .blue-line { fill: none; stroke: #6db6ff; stroke-width: 3; }
+      .green-line { fill: none; stroke: #6bd48a; stroke-width: 3; }
+      .blue-dot { fill: #b9d4ef; stroke: #d9d9d9; stroke-width: 2; }
+      .green-dot { fill: #6bd48a; stroke: #d9d9d9; stroke-width: 2; }
+      .legend-text { fill: #e5e7eb; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Arial, sans-serif; font-size: 16px; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="900" height="500"/>
+
+  <!-- Chart geometry -->
+  <!-- plot area: left 90, right 860, top 40, bottom 390 -->
+
+  <!-- Horizontal gridlines and y ticks -->
+  <line class="grid" x1="90" y1="40" x2="860" y2="40"/>
+  <line class="grid" x1="90" y1="127.5" x2="860" y2="127.5"/>
+  <line class="grid" x1="90" y1="215" x2="860" y2="215"/>
+  <line class="grid" x1="90" y1="302.5" x2="860" y2="302.5"/>
+  <line class="grid" x1="90" y1="390" x2="860" y2="390"/>
+
+  <!-- Axes -->
+  <line class="axis" x1="90" y1="40" x2="90" y2="390"/>
+  <line class="axis" x1="90" y1="390" x2="860" y2="390"/>
+
+  <!-- Y ticks -->
+  <line class="tick" x1="90" y1="40" x2="78" y2="40"/>
+  <line class="tick" x1="90" y1="127.5" x2="78" y2="127.5"/>
+  <line class="tick" x1="90" y1="215" x2="78" y2="215"/>
+  <line class="tick" x1="90" y1="302.5" x2="78" y2="302.5"/>
+  <line class="tick" x1="90" y1="390" x2="78" y2="390"/>
+
+  <!-- Y tick labels -->
+  <text class="label" x="62" y="46" text-anchor="end">11</text>
+  <text class="label" x="62" y="133.5" text-anchor="end">10.5</text>
+  <text class="label" x="62" y="221" text-anchor="end">10</text>
+  <text class="label" x="62" y="308.5" text-anchor="end">9.5</text>
+  <text class="label" x="62" y="396" text-anchor="end">9</text>
+
+  <!-- X ticks and labels -->
+  <line class="tick" x1="125" y1="390" x2="125" y2="402"/><text class="label" x="125" y="430" text-anchor="middle">20</text>
+  <line class="tick" x1="202" y1="390" x2="202" y2="402"/><text class="label" x="202" y="430" text-anchor="middle">21</text>
+  <line class="tick" x1="279" y1="390" x2="279" y2="402"/><text class="label" x="279" y="430" text-anchor="middle">22</text>
+  <line class="tick" x1="356" y1="390" x2="356" y2="402"/><text class="label" x="356" y="430" text-anchor="middle">23</text>
+  <line class="tick" x1="433" y1="390" x2="433" y2="402"/><text class="label" x="433" y="430" text-anchor="middle">24</text>
+  <line class="tick" x1="510" y1="390" x2="510" y2="402"/><text class="label" x="510" y="430" text-anchor="middle">25</text>
+  <line class="tick" x1="587" y1="390" x2="587" y2="402"/><text class="label" x="587" y="430" text-anchor="middle">26</text>
+  <line class="tick" x1="664" y1="390" x2="664" y2="402"/><text class="label" x="664" y="430" text-anchor="middle">27</text>
+  <line class="tick" x1="741" y1="390" x2="741" y2="402"/><text class="label" x="741" y="430" text-anchor="middle">28</text>
+  <line class="tick" x1="818" y1="390" x2="818" y2="402"/><text class="label" x="818" y="430" text-anchor="middle">29</text>
+
+  <!-- Theoretical limit line -->
+  <polyline class="green-line" points="125,215 202,215 279,215 356,215 433,215 510,215 587,215 664,215 741,215 818,215"/>
+  <circle class="green-dot" cx="125" cy="215" r="5.5"/>
+  <circle class="green-dot" cx="202" cy="215" r="5.5"/>
+  <circle class="green-dot" cx="279" cy="215" r="5.5"/>
+  <circle class="green-dot" cx="356" cy="215" r="5.5"/>
+  <circle class="green-dot" cx="433" cy="215" r="5.5"/>
+  <circle class="green-dot" cx="510" cy="215" r="5.5"/>
+  <circle class="green-dot" cx="587" cy="215" r="5.5"/>
+  <circle class="green-dot" cx="664" cy="215" r="5.5"/>
+  <circle class="green-dot" cx="741" cy="215" r="5.5"/>
+  <circle class="green-dot" cx="818" cy="215" r="5.5"/>
+
+  <!-- Binomial estimate line -->
+  <polyline class="blue-line" points="125,320 202,136.25 279,293.75 356,162.5 433,271 510,180 587,253.5 664,195.75 741,241.25 818,204.5"/>
+  <circle class="blue-dot" cx="125" cy="320" r="5.5"/>
+  <circle class="blue-dot" cx="202" cy="136.25" r="5.5"/>
+  <circle class="blue-dot" cx="279" cy="293.75" r="5.5"/>
+  <circle class="blue-dot" cx="356" cy="162.5" r="5.5"/>
+  <circle class="blue-dot" cx="433" cy="271" r="5.5"/>
+  <circle class="blue-dot" cx="510" cy="180" r="5.5"/>
+  <circle class="blue-dot" cx="587" cy="253.5" r="5.5"/>
+  <circle class="blue-dot" cx="664" cy="195.75" r="5.5"/>
+  <circle class="blue-dot" cx="741" cy="241.25" r="5.5"/>
+  <circle class="blue-dot" cx="818" cy="204.5" r="5.5"/>
+
+  <!-- Axis labels -->
+  <text class="label" x="475" y="472" text-anchor="middle">N (number of steps)</text>
+  <text class="label" x="28" y="215" text-anchor="middle" transform="rotate(-90 28 215)">Option price</text>
+
+  <!-- Legend -->
+  <circle cx="295" cy="455" r="6" fill="#1f6ad2"/>
+  <text class="legend-text" x="308" y="460">Binomial estimate</text>
+  <circle cx="485" cy="455" r="6" fill="#37a854"/>
+  <text class="legend-text" x="498" y="460">Theoretical limit</text>
+</svg>
