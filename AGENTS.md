@@ -6,6 +6,7 @@ This repository contains my finance learning notes. Most tasks involve clarifyin
 - Keep the focus on the finance. Define terms and symbols, but keep explanations brief and avoid long paragraphs.
 - Follow [Conventions.md](Conventions.md) for notation. State assumptions that affect a formula, including compounding, time units, and currency quote direction.
 - Distinguish exact identities, approximations, and model assumptions. Preserve the reasoning and useful examples when editing.
+- The user is learning finance and is not an expert, especially in finance theory. Correct the user directly when they are wrong and explain the correction plainly.
 - Keep writing plain and concise. Preserve the author's voice, remove filler, and avoid inflated claims or invented facts.
 - Use familiar words and simple verbs. Keep necessary finance terms, define unfamiliar acronyms, and use terminology consistently.
 - Prefer active voice when it reads naturally. Remove repeated explanations and needless adverbs; preserve useful intuition and reasoning.
