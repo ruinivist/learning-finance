@@ -1,5 +1,10 @@
 # Factors and directions
 
+**Assumptions**
+
+- only the factor heading under discussion is assumed to be changing, rest are fixed.
+  - so even if rising rates may cause stock prices to fall, it's not something we account for in this discussion. These are partial derivatives aka sensitivities
+
 ## Interest rate
 
 Higher rates raise call premiums and lower put premiums, holding other inputs fixed. Assume European options on a stock with no dividends, constant volatility, and Black-Scholes pricing. Here $S_0$ is today's stock price, $K$ the strike, $\tau$ years to expiry, and $r$ the continuously compounded annual risk-free rate.
@@ -14,7 +19,7 @@ $$E^Q[S_\tau]=S_0e^{r\tau}.$$
 
 Higher $r$ shifts terminal stock prices upward while $K$ stays fixed. Calls benefit; puts lose value. A put's payoff is $\max(K-S_\tau,0)$: it falls as the stock rises, but stops at zero.
 
-Discounting also matters. Let $A=S_0e^{-\sigma^2\tau/2+\sigma\sqrt{\tau}Z}$, where $\sigma$ is annualized volatility and $Z\sim N(0,1)$ under $Q$. Today's premiums are
+Discounting also matters. Let $A=e^{-r\tau}S_\tau=S_0e^{-\sigma^2\tau/2+\sigma\sqrt{\tau}Z}$ be the discounted terminal stock price, where $\sigma$ is annualized volatility and $Z\sim N(0,1)$ under $Q$. Unlike $E^Q[S_\tau]$, $A$ is random; its expectation is $E^Q[A]=S_0$. Today's premiums are
 
 $$C_0=E^Q[\max(A-Ke^{-r\tau},0)].$$
 
@@ -36,3 +41,38 @@ A delta-neutral hedge offsets the option position's sensitivity to the stock pri
 For existing positions, higher rates help long calls and short puts, and hurt short calls and long puts. The premium already paid or received stays fixed; the price to close changes.
 
 > Sensitivity to interest rate is $\rho$
+
+### Practice
+
+<details>
+<summary>How do higher interest rates affect call and put prices?</summary>
+
+For European equity options, higher rates increase call prices and decrease put prices, holding the current stock price, volatility, dividends, and time to expiry fixed. This sensitivity is called rho.
+
+A call lets you defer paying the strike, which becomes more valuable at higher rates. A put gives you the right to receive the strike at expiry, and that future payment is worth less today when rates are higher.
+
+</details>
+
+<details>
+<summary>What if the stock price also falls when rates rise?</summary>
+
+A falling stock price hurts a long call and helps a long put. The overall move depends on the size of that effect and the direct rate effect, as well as changes in implied volatility or expected dividends.
+
+</details>
+
+<details>
+<summary>How does risk-neutral pricing explain the rate effect?</summary>
+
+With the current stock price fixed, a higher rate increases the risk-neutral forward price and also changes the discount factor. In Black-Scholes, the combined effect gives a European call positive rho and a European put negative rho.
+
+The risk-neutral forward price is a pricing quantity, not a forecast that the stock will rise in reality.
+
+</details>
+
+---
+
+Summary
+
+- rates
+  - call lets you defer paying a fixed $K$ so higher rates make it more attractive, opposite for puts as you receive fixed $K$ at expiry
+  - TODO
