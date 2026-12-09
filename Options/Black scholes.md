@@ -16,6 +16,16 @@ The components are:
 
 The drift and Itô correction scale with $T$. The random contribution has standard deviation $\sigma\sqrt{T}$.
 
+The table shows how a 10% gain and a 10% loss contribute to simple and log returns.
+
+| Price move | Simple return | Log return |
+| --- | ---: | ---: |
+| 100 to 110 | $+10\%$ | $\ln(1.10) \approx +9.53\%$ |
+| 110 to 99 | $-10\%$ | $\ln(0.90) \approx -10.54\%$ |
+| 100 to 99 overall | $-1\%$ | $\ln(0.99) \approx -1.01\%$ |
+
+Simple returns compound by multiplying their growth factors, $1.10 \times 0.90 = 0.99$. Log returns add. The loss contributes more to log growth in absolute value than the gain. The Itô correction captures this asymmetry for small random moves in the model.
+
 ## Pricing a call
 
 Let $K$ be the strike, $S_0$ the current stock price, $T$ the time to expiry in years, and $r$ the continuously compounded annual risk-free rate.
